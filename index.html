@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Café Élégance</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <nav id="navbar">
+    <div class="logo">Café Élégance</span></div>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#testimonials">Reviews</a></li>
+      <li><a href="#reserve">Reserve</a></li>
+    </ul>
+    <button class="nav-btn" onclick="document.getElementById('reserve').scrollIntoView({behavior:'smooth'})">Book a Table</button>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-content">
+      <div class="hero-tag">Est. 2025 · Lahore, Pakistan</div>
+      <h1>Where Every Sip<br>Tells a <em>Story</em></h1>
+      <p>Handcrafted coffees, artisan pastries, and warm ambiance — your daily escape from the ordinary.</p>
+      <div class="hero-btns">
+        <button class="btn-primary" onclick="document.getElementById('menu').scrollIntoView({behavior:'smooth'})">Explore Menu</button>
+        <button class="btn-outline" onclick="document.getElementById('reserve').scrollIntoView({behavior:'smooth'})">Reserve a Table</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="about-img"><img src ="https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=800&h=600&fit=crop" alt = "Cafe image"></div>
+    <div class="about-text">
+      <div class="section-label">Our Story</div>
+      <h2>Crafted with Passion,<br>Served with Love</h2>
+      <p>Café Élégance was born from a simple dream — to create a space where quality coffee meets genuine warmth. Every bean is sourced ethically, every pastry baked fresh each morning.</p>
+      <p>We believe a great cup of coffee can change your entire day. That's why we obsess over every detail, from the grind size to the pour temperature.</p>
+      <div class="stats">
+        <div>
+          <div class="stat-num">6+</div>
+          <div class="stat-label">Years Serving</div>
+        </div>
+        <div>
+          <div class="stat-num">50k+</div>
+          <div class="stat-label">Happy Customers</div>
+        </div>
+        <div>
+          <div class="stat-num">30+</div>
+          <div class="stat-label">Menu Items</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MENU SECTION: -->
+  <section class="menu" id="menu">
+    <div class="section-header">
+      <div class="section-label">What We Serve</div>
+      <h2>Our Menu</h2>
+      <p>Fresh ingredients, timeless recipes, unforgettable taste</p>
+    </div>
+    <div class="menu-tabs">
+      <button class="tab-btn active" onclick="showTab('coffee', this)">Coffee</button>
+      <button class="tab-btn" onclick="showTab('food', this)">Food</button>
+      <button class="tab-btn" onclick="showTab('desserts', this)">Desserts</button>
+    </div>
+
+    <!-- COFFEE :-->
+    <div id="coffee" class="menu-panel active">
+      <div class="menu-item">
+        <div class="menu-item-img"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjqeQbJzcaKLp9HqX0PMBiPQbeVKTvOFcEew&s" alt="Espresso"></div>
+        <div class="menu-item-info"><h3>Signature Espresso</h3><p>Rich double shot with velvety crema and deep chocolate notes</p><div class="menu-item-footer"><span class="price">Rs. 350</span><button class="add-btn">+</button></div></div>
+      </div>
+      <div class="menu-item">
+        <div class="menu-item-img"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcMYXOiiokyQldUqCSvfVDJNqDl2mAaKIN7g&s" alt="Creamy latte"></div>
+        <div class="menu-item-info"><h3>Creamy Latte</h3><p>Smooth espresso with steamed milk and delicate latte art</p><div class="menu-item-footer"><span class="price">Rs. 450</span><button class="add-btn">+</button></div></div>
+      </div>
+      <div class="menu-item">
+        <div class="menu-item-img"><img src="https://www.thespruceeats.com/thmb/tslrlltjn4KHiLMmMwr6H-Zq93M=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/iced-caramel-macchiato-5080057-04-e367a683a1644f2293b768878cffcc50.jpg" alt="Iced caramel macchiato"></div>
+        <div class="menu-item-info"><h3>Iced Caramel Macchiato</h3><p>Cold milk, vanilla, espresso, and golden caramel drizzle</p><div class="menu-item-footer"><span class="price">Rs. 550</span><button class="add-btn">+</button></div></div>
+      </div>
+      <div class="menu-item">
+        <div class="menu-item-img"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS88lj-L1Ahjhan9m1NJsrXrzzpHjtuS4c6WA&s" alt="Matcha Latte"></div>
+        <div class="menu-item-info"><h3>Matcha Latte</h3><p>Premium ceremonial matcha blended with oat milk</p><div class="menu-item-footer"><span class="price">Rs. 500</span><button class="add-btn">+</button></div></div>
+      </div>
+    </div>
+
+    <!-- FOOD : -->
+    <div id="food" class="menu-panel">
+      <div class="menu-item">
+        <div class="menu-item-img"><img src="https://images.pexels.com/photos/9694612/pexels-photo-9694612.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500" alt="Butter Croissant"></div>
+        <div class="menu-item-info"><h3>Butter Croissant</h3><p>Flaky, buttery, baked fresh every morning at 6am</p><div class="menu-item-footer"><span class="price">Rs. 300</span><button class="add-btn">+</button></div></div>
+      </div>
+      <div class="menu-item">
+        <div class="menu-item-img"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2uTV4CkZy5oVca9xZzkdurUiNU-bPVxQmkg&s" alt="club sandwich"></div>
+        <div class="menu-item-info"><h3>Club Sandwich</h3><p>Triple-layered with grilled chicken, cheese, and fresh veggies</p><div class="menu-item-footer"><span class="price">Rs. 650</span><button class="add-btn">+</button></div></div>
+      </div>
+      <div class="menu-item">
+        <div class="menu-item-img"><img src="https://static01.nyt.com/images/2024/08/13/multimedia/LH-Garden-Saladrex-tlqm/LH-Garden-Saladrex-tlqm-master768.jpg" alt="Garden Salad"></div>
+        <div class="menu-item-info"><h3>Garden Salad</h3><p>Seasonal greens with lemon-herb vinaigrette and seeds</p><div class="menu-item-footer"><span class="price">Rs. 450</span><button class="add-btn">+</button></div></div>
+      </div>
+    </div>
+
+    <!-- DESSERTS: -->
+    <div id="desserts" class="menu-panel">
+      <div class="menu-item">
+        <div class="menu-item-img"><img src="https://static01.nyt.com/images/2017/04/05/dining/05COOKING-TIRAMISU1/05COOKING-TIRAMISU1-jumbo-v2.jpg?w=400&h=300&fit=crop" alt="Tiramisu"></div>
+        <div class="menu-item-info"><h3>Tiramisu</h3><p>Classic Italian dessert with espresso-soaked ladyfingers</p><div class="menu-item-footer"><span class="price">Rs. 500</span><button class="add-btn">+</button></div></div>
+      </div>
+      <div class="menu-item">
+        <div class="menu-item-img"><img src="https://media.istockphoto.com/id/2152360084/photo/slice-of-strawberry-cheesecake.jpg?s=612x612&w=0&k=20&c=eulfriqaI64cCdkm5egnfQ2JFvwv8uliMb4cSHw0quI=" alt="Cheesecake"></div>
+        <div class="menu-item-info"><h3>Cheesecake Slice</h3><p>New York style with berry compote and graham cracker base</p><div class="menu-item-footer"><span class="price">Rs. 450</span><button class="add-btn">+</button></div></div>
+      </div>
+      <div class="menu-item">
+        <div class="menu-item-img"><img src="https://t4.ftcdn.net/jpg/19/44/06/03/360_F_1944060304_GDJPZH6Q6xJg6A9B0zlwIHBQOCAyJnq0.jpg" alt="Lava Cake"></div>
+        <div class="menu-item-info"><h3>Chocolate Lava Cake</h3><p>Warm molten center with vanilla bean ice cream</p><div class="menu-item-footer"><span class="price">Rs. 550</span><button class="add-btn">+</button></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials" id="testimonials">
+    <div class="section-header">
+      <div class="section-label">Guest Reviews</div>
+      <h2>What People Say</h2>
+    </div>
+    <div class="testimonial-grid">
+      <div class="testimonial-card"><div class="stars">★★★★★</div><p>"The best coffee in Lahore, hands down. The ambiance is perfect for working or just relaxing on a weekend morning."</p><div class="reviewer">— Ayesha M.</div></div>
+      <div class="testimonial-card"><div class="stars">★★★★★</div><p>"Café Élégance feels like a little corner of Paris in the heart of the city. The croissants are absolutely divine!"</p><div class="reviewer">— Omar K.</div></div>
+      <div class="testimonial-card"><div class="stars">★★★★☆</div><p>"Great service, gorgeous interior, and the matcha latte is something I look forward to every single morning."</p><div class="reviewer">— Sara T.</div></div>
+    </div>
+  </section>
+
+  <!-- RESERVATION -->
+  <section class="reservation" id="reserve">
+    <div class="section-label" style="color: var(--gold);">Reserve Your Spot</div>
+    <h2>Book a Table</h2>
+    <p>Join us for an unforgettable dining experience</p>
+    <form class="res-form" onsubmit="handleReservation(event)">
+      <input type="text" placeholder="Your Name" required />
+      <input type="email" placeholder="Email Address" required />
+      <input type="date" required />
+      <select>
+        <option value="">Guests</option>
+        <option>1 Person</option>
+        <option>2 People</option>
+        <option>3–4 People</option>
+        <option>5+ People</option>
+      </select>
+      <button type="submit" class="btn-primary">Confirm Booking</button>
+    </form>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>2025 <span>Café Élégance</span> Pakistan . All Rights Reserved</p>
+    <p style="margin-top:0.5rem;">📍 Main Boulevard &nbsp;|&nbsp; 📞 +92 123 1234567 &nbsp;|&nbsp; ✉️ cafe@Café Élégance.pk</p>
+  </footer>
+
+  <script>
+    // Navbar scroll effect
+    window.addEventListener('scroll', () => {
+      document.getElementById('navbar').classList.toggle('scrolled', window.scrollY > 50);
+    });
+
+    // Menu tabs - show/hide panels
+    function showTab(tabId, btn) {
+      document.querySelectorAll('.menu-panel').forEach(p => p.classList.remove('active'));
+      document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+      document.getElementById(tabId).classList.add('active');
+      btn.classList.add('active');
+    }
+
+    // Reservation form handler
+    function handleReservation(e) {
+      e.preventDefault();
+      alert('🎉 Table booked successfully! We look forward to welcoming you at La Maison.');
+      e.target.reset();
+    }
+
+    // Add to cart interactive animation (fits with new image design)
+    document.querySelectorAll('.add-btn').forEach(btn => {
+      btn.addEventListener('click', function() {
+        this.textContent = '✓';
+        this.style.background = '#4caf50';
+        setTimeout(() => { this.textContent = '+'; this.style.background = ''; }, 1500);
+      });
+    });
+  </script>
+</body>
+</html>
